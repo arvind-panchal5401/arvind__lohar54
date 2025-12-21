@@ -160,8 +160,20 @@ section .Herotext2 {
     font-size: 30px;
 }
 .greet{
-    background-color: #6c32d0;
-    font-size: 100px;
-    font: 300;
- 
+    background-color: #73030d;
+  
+}
+.greet h1{
+  font-weight: 600;
+  font-size: 100px;
+  justify-content: start;
+  align-items: flex-start;
+  margin-left: 3%;
+  padding-top: 3%;   
+}
+.greet h2{
+   justify-items: center;
+   align-items: center;
+    font-size: 400px;
+    padding: -500%  9%;
 }
